@@ -1,3 +1,5 @@
+
+
 # DocMTAgent
 This repository releases the codes and data for the paper -- [DelTA: An Online Document-Level Translation Agent Based on Multi-Level Memory](https://arxiv.org/abs/2410.08143).
 
@@ -29,7 +31,7 @@ This repository releases the codes and data for the paper -- [DelTA: An Online D
 
 - **Proper Noun Records**: Maintain a repository of previously encountered proper nouns and their initial translations within the document, ensuring consistency by reusing the same translation for each subsequent occurrence of the same proper noun.
 - **Bilingual Summary**: Contain summaries of both the source and target texts, capturing the core meanings and genre characteristics of the documents to enhance translation coherence.
-- **Long-Term Memory**: Store contextual sentences in a wide span, from which reletive sentences will be retrieved while translating subsequent sentences.
+- **Long-Term Memory**: Store contextual sentences in a wide span, from which relevant sentences will be retrieved while translating subsequent sentences.
 - **Short-Term Memory**: Store contextual sentences in a narrow span, which will be utilized as demonstration exemplars while translating subsequent sentences.
 
 <div align="center">
